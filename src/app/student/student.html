@@ -1,0 +1,12 @@
+<div class="student-container">
+  <input type="text" class="student-input" [(ngModel)]="name" placeholder="Name" /> <br />
+  <input type="number" class="student-input" [(ngModel)]="age" placeholder="Age" /> <br />
+  <input type="text" class="student-input" [(ngModel)]="city" placeholder="City" /> <br />
+  <div class="button-container">
+    <button class="student-button" (click)="addStudent()">Add details</button>
+    <button class="student-button" (click)="showStudentDetails()">Show Details</button>
+  </div>
+
+  <br /><br />
+  <p [innerHTML]="msg"></p>
+</div>
